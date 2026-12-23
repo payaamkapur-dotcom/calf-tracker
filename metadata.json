@@ -1,0 +1,6 @@
+{
+  "name": "Soleus — Calf Raises Tracker",
+  "description": "Mobile-first dark-mode calf raises workout tracker with kg-only precision logging, 4-phase tempo pacer, isolated PRs, unilateral symmetry analytics, and local backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
